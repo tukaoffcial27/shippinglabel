@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shiplabelmaker.netlify.app/sitemap.xml
+Sitemap: https://shippinglabel.guidify.app/sitemap.xml

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <title>Shipping Label Pro — Cetak Resi Thermal Otomatis</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aplikasi cetak label pengiriman thermal A6. Auto barcode generator, smart memory data toko. Cocok untuk semua ekspedisi.">
+
+  <meta name="google-site-verification" content="F8-qAir322zBSKzxINGeb_ahWPg-JPWwtIBUBm-Osik" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@300;400;600;800&swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: '#d4af37',
+            emerald: '#047857',
+            darkgreen: '#064e3b',
+            danger: '#dc2626'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Cinzel', 'serif']
+          },
+          animation: {
+            'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-green-50 text-gray-800 font-sans">
+
+<div id="sticky-timer" class="fixed top-0 left-0 w-full bg-danger text-white text-center py-2 z-50 shadow-md hidden">
+  <p class="text-sm md:text-base font-bold">
+    🔥 PROMO SELLER JUARA BERAKHIR DALAM: 
+    <span id="timer-display" class="bg-white text-danger px-2 py-0.5 rounded ml-2 font-mono text-lg">02:00:00</span>
+  </p>
+</div>
+
+<div class="h-10"></div>
+
+<section class="bg-darkgreen text-white py-16 px-6 relative overflow-hidden">
+  <div class="absolute top-0 left-0 w-full h-full opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+
+  <div class="max-w-4xl mx-auto text-center relative z-10">
+    <div class="inline-block bg-emerald/30 border border-gold text-gold px-4 py-1 rounded-full text-sm font-bold mb-6 tracking-wider shadow-lg">
+      🚚 WAJIB PUNYA: TOOLS CETAK RESI INSTAN
+    </div>
+    
+    <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6 font-serif">
+      Kirim Paket Lebih Cepat <br>
+      <span class="text-gold">Tampil Lebih Profesional</span>
+    </h1>
+
+    <p class="text-lg text-gray-300 max-w-2xl mx-auto mb-8 font-light">
+      Ubah resi tulis tangan yang berantakan menjadi <strong>Label Thermal A6</strong> siap tempel. Lengkap dengan <strong>Barcode Otomatis</strong> agar mudah discan kurir.
+    </p>
+
+    <div class="mb-8 p-5 bg-white/5 rounded-xl inline-block backdrop-blur-sm border border-emerald/50">
+      <p class="text-sm text-gray-300 mb-1 uppercase tracking-widest">Harga Promo Olshop</p>
+      <div class="flex items-center justify-center gap-4">
+        <span class="line-through text-gray-500 text-xl decoration-red-500">Rp 149.000</span>
+        <span class="text-gold text-5xl font-serif font-bold">Rp 49.000</span>
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row gap-4 justify-center">
+      <a href="#checkout" class="bg-gold text-darkgreen px-8 py-4 rounded-lg font-bold text-xl hover:bg-yellow-500 transition transform hover:-translate-y-1 shadow-lg shadow-gold/20 flex items-center justify-center gap-2">
+        <span>🚀</span> Ambil Promo Sekarang
+      </a>
+      <a href="#demo" class="border border-emerald-400 text-emerald-100 px-8 py-4 rounded-lg font-bold text-xl hover:bg-emerald-900 transition">
+        Lihat Preview
+      </a>
+    </div>
+
+    <p class="text-xs text-gray-400 mt-6 flex justify-center gap-4">
+      <span>🔒 Sekali Bayar</span>
+      <span>⚡ Support Thermal & HVS</span>
+      <span>∞ Unlimited Print</span>
+    </p>
+  </div>
+</section>
+
+<section class="bg-white border-b border-gray-200 py-10 shadow-sm relative z-20">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-gray-100">
+      
+      <div class="flex flex-col items-center">
+        <span class="text-4xl font-extrabold text-emerald mb-1">50k+</span>
+        <span class="text-xs text-gray-500 font-bold uppercase tracking-wide">Paket Terkirim</span>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <span class="text-4xl font-extrabold text-gold mb-1">2.500+</span>
+        <span class="text-xs text-gray-500 font-bold uppercase tracking-wide">Toko Aktif</span>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <span class="text-4xl font-extrabold text-emerald mb-1">All Exp</span>
+        <span class="text-xs text-gray-500 font-bold uppercase tracking-wide">J&T / JNE / SiCepat</span>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <span class="text-4xl font-extrabold text-gold mb-1">4.9/5</span>
+        <span class="text-xs text-gray-500 font-bold uppercase tracking-wide">Seller Rating</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="demo" class="py-16 px-6 bg-green-50">
+  <div class="max-w-6xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-4 text-darkgreen font-serif">Tampilan Modern & Rapi</h2>
+    <p class="text-gray-600 mb-10 max-w-2xl mx-auto">
+      Tinggalkan cara lama. Gunakan label yang membuat paket Anda terlihat seperti toko Official Store di Marketplace.
+    </p>
+
+    <div class="grid md:grid-cols-3 gap-6 items-start">
+      <div class="group relative rounded-xl overflow-hidden shadow-2xl border border-gray-200 bg-white">
+        <div class="absolute top-2 left-2 bg-darkgreen text-white text-xs px-2 py-1 rounded z-10 uppercase">Editor Label</div>
+        <img src="preview-shipping.jpg" alt="Editor Input Data" class="w-full h-auto transform group-hover:scale-102 transition duration-500">
+      </div>
+      
+      <div class="group relative rounded-xl overflow-hidden shadow-2xl border border-gray-200 bg-white">
+        <div class="absolute top-2 left-2 bg-darkgreen text-white text-xs px-2 py-1 rounded z-10 uppercase">Hasil Thermal A6</div>
+        <img src="preview-shipping1.jpg" alt="Preview Cetak Barcode" class="w-full h-auto transform group-hover:scale-102 transition duration-500">
+      </div>
+
+      <div class="group relative rounded-xl overflow-hidden shadow-2xl border border-gray-200 bg-white">
+        <div class="absolute top-2 left-2 bg-darkgreen text-white text-xs px-2 py-1 rounded z-10 uppercase">Tampilan Android</div>
+        <img src="preview-shipping2.jpg" alt="Aplikasi di HP" class="w-full h-auto transform group-hover:scale-102 transition duration-500">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-16 px-6 bg-white">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl font-bold text-center mb-12 text-darkgreen font-serif">
+      Upgrade Toko Anda <span class="text-gold">Sekarang Juga!</span>
+    </h2>
+
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+      <div class="space-y-6">
+        
+        <div class="flex gap-4">
+          <div class="bg-emerald p-3 rounded-lg h-fit text-white shadow-lg">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v1m6 11h2m-6 0h-2v4h2v-4zM6 8v4M6 16v4m6-12v1m0 0v1m-6-1h6m-6 1h6m-6-1v1m6-1v1" /></svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-xl mb-1 text-darkgreen">Auto-Barcode Generator</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Cukup ketik nomor resi/booking, Barcode langsung muncul otomatis. Memudahkan kurir scan paket tanpa error.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex gap-4">
+          <div class="bg-emerald p-3 rounded-lg h-fit text-white shadow-lg">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" /></svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-xl mb-1 text-darkgreen">Siap Cetak Thermal (A6)</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Layout sudah disetting pas ukuran 100x150mm (A6). Tidak perlu atur margin lagi. Bisa juga pakai printer biasa (A4).
+            </p>
+          </div>
+        </div>
+
+        <div class="flex gap-4">
+          <div class="bg-emerald p-3 rounded-lg h-fit text-white shadow-lg">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-xl mb-1 text-darkgreen">Smart Memory Toko</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Data pengirim (Nama Toko & No HP) tersimpan otomatis. Tidak perlu ketik ulang setiap kali ada orderan baru.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow-2xl border border-gray-100">
+        <h4 class="font-bold mb-4 text-center text-darkgreen font-serif border-b pb-4">PERBANDINGAN CARA KERJA</h4>
+        <div class="space-y-4 text-sm">
+          <div class="flex justify-between items-center border-b border-gray-50 pb-2">
+            <span class="text-gray-500">Tulis Tangan</span>
+            <span class="text-red-500 font-bold">❌ Capek & Lama</span>
+          </div>
+           <div class="flex justify-between items-center border-b border-gray-50 pb-2">
+            <span class="text-gray-500">Scan Barcode Kurir</span>
+            <span class="text-red-500 font-bold">❌ Tidak Ada</span>
+          </div>
+           <div class="flex justify-between items-center border-b border-gray-50 pb-2">
+            <span class="text-gray-500">Kesan Toko</span>
+            <span class="text-red-500 font-bold">❌ Kurang Bonafit</span>
+          </div>
+          <div class="bg-darkgreen p-5 rounded text-center mt-4 shadow-lg">
+            <p class="font-serif font-bold text-gold mb-1">SHIPPING LABEL PRO</p>
+            <p class="text-white text-lg font-bold">✅ CEPAT, RAPI, CUAN!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-16 px-6 bg-green-50">
+  <div class="max-w-5xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-10 text-darkgreen font-serif">Cara Pakai (4 Langkah Simpel)</h2>
+    
+    <div class="grid md:grid-cols-4 gap-6 text-left">
+      <div class="relative pl-8 border-l-2 border-emerald">
+        <div class="absolute -left-3 top-0 bg-gold text-darkgreen w-6 h-6 rounded-full text-center font-bold text-sm leading-6 border border-darkgreen">1</div>
+        <h4 class="font-bold text-lg mb-2 text-darkgreen font-serif">Buka File</h4>
+        <p class="text-sm text-gray-600">Buka file HTML di Browser Chrome (Android atau Laptop).</p>
+      </div>
+      <div class="relative pl-8 border-l-2 border-emerald">
+        <div class="absolute -left-3 top-0 bg-gold text-darkgreen w-6 h-6 rounded-full text-center font-bold text-sm leading-6 border border-darkgreen">2</div>
+        <h4 class="font-bold text-lg mb-2 text-darkgreen font-serif">Isi Data Toko</h4>
+        <p class="text-sm text-gray-600">Input nama toko sekali saja, lalu klik Simpan Toko.</p>
+      </div>
+      <div class="relative pl-8 border-l-2 border-emerald">
+        <div class="absolute -left-3 top-0 bg-gold text-darkgreen w-6 h-6 rounded-full text-center font-bold text-sm leading-6 border border-darkgreen">3</div>
+        <h4 class="font-bold text-lg mb-2 text-darkgreen font-serif">Input Order</h4>
+        <p class="text-sm text-gray-600">Masukkan No. Resi (Barcode muncul) dan data pembeli.</p>
+      </div>
+      <div class="relative pl-8 border-l-2 border-emerald">
+        <div class="absolute -left-3 top-0 bg-gold text-darkgreen w-6 h-6 rounded-full text-center font-bold text-sm leading-6 border border-darkgreen">4</div>
+        <h4 class="font-bold text-lg mb-2 text-darkgreen font-serif">Cetak Label</h4>
+        <p class="text-sm text-gray-600">Klik Cetak Label. Siap tempel di paket!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="checkout" class="py-20 px-6 bg-darkgreen text-white text-center relative overflow-hidden">
+   <div class="absolute top-0 right-0 w-64 h-64 bg-emerald rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse-slow"></div>
+   <div class="absolute bottom-0 left-0 w-64 h-64 bg-yellow-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse-slow"></div>
+
+  <div class="max-w-4xl mx-auto relative z-10">
+    <h2 class="text-3xl md:text-5xl font-bold mb-6 font-serif">Modal Sekali, Untung Berkali-kali</h2>
+    <p class="text-gray-300 mb-8 text-lg">
+      Jangan biarkan waktu Anda habis hanya untuk menulis alamat paket.<br>
+      Otomatisasi sekarang juga!
+    </p>
+
+    <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl max-w-lg mx-auto border border-emerald/50 shadow-2xl mb-8 relative">
+      <div class="absolute -top-4 right-4 bg-danger text-white px-4 py-1 rounded-full text-sm font-bold shadow-md transform rotate-2 uppercase">
+        DISKON 67%
+      </div>
+
+      <div class="flex justify-between items-end mb-4 border-b border-gray-600 pb-4">
+        <span class="text-gray-300 font-serif">Harga Normal</span>
+        <span class="line-through text-gray-400 font-serif">Rp 149.000</span>
+      </div>
+      <div class="flex justify-between items-end mb-6">
+        <span class="text-gold font-bold text-xl animate-pulse uppercase tracking-widest">HARGA PROMO</span>
+        <span class="text-5xl font-bold text-white font-serif">Rp 49rb</span>
+      </div>
+      
+      <a href="http://lynk.id/tukastore/zk37z84dqrox/checkout" class="block w-full bg-gold text-darkgreen font-bold text-xl py-4 rounded-lg hover:bg-yellow-500 transition transform hover:scale-105 shadow-lg border border-yellow-400 uppercase tracking-wide">
+        DOWNLOAD SEKARANG ➔
+      </a>
+      <p class="text-xs text-gray-400 mt-3 italic">Promo berakhir saat timer di atas habis.</p>
+    </div>
+
+    <div class="text-sm text-gray-400 space-x-4 flex justify-center items-center font-serif">
+      <span class="flex items-center gap-1">★ 4.9/5 Rating</span>
+      <span>•</span>
+      <span>Garansi File Works 100%</span>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-darkgreen text-gray-400 py-8 text-center text-sm border-t border-emerald-900">
+  <p class="font-serif">© 2025 Shipping Label Pro. All Rights Reserved.</p>
+  <p class="mt-2 text-xs opacity-50">Produk digital - Non Refundable.</p>
+</footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const timerElement = document.getElementById('timer-display');
+    const stickyBar = document.getElementById('sticky-timer');
+    const STORAGE_KEY = 'shipping_promo_endtime'; 
+    const DURATION_HOURS = 2;
+
+    stickyBar.classList.remove('hidden');
+
+    let endTime = localStorage.getItem(STORAGE_KEY);
+
+    if (!endTime) {
+      const now = new Date();
+      now.setHours(now.getHours() + DURATION_HOURS);
+      endTime = now.getTime();
+      localStorage.setItem(STORAGE_KEY, endTime);
+    }
+
+    function updateTimer() {
+      const now = new Date().getTime();
+      const distance = endTime - now;
+
+      if (distance < 0) {
+        timerElement.innerHTML = "00:00:00";
+        return;
+      }
+
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      timerElement.innerHTML = 
+        (hours < 10 ? "0" + hours : hours) + ":" + 
+        (minutes < 10 ? "0" + minutes : minutes) + ":" + 
+        (seconds < 10 ? "0" + seconds : seconds);
+    }
+
+    setInterval(updateTimer, 1000);
+    updateTimer(); 
+  });
+</script>
+
+</body>
+</html>
