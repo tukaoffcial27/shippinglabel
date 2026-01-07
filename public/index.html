@@ -1,331 +1,251 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <title>Shipping Label Pro — Cetak Resi Thermal Otomatis</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Aplikasi cetak label pengiriman thermal A6. Auto barcode generator, smart memory data toko. Cocok untuk semua ekspedisi.">
-
-  <meta name="google-site-verification" content="F8-qAir322zBSKzxINGeb_ahWPg-JPWwtIBUBm-Osik" />
-
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@300;400;600;800&swap" rel="stylesheet">
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            gold: '#d4af37',
-            emerald: '#047857',
-            darkgreen: '#064e3b',
-            danger: '#dc2626'
-          },
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            serif: ['Cinzel', 'serif']
-          },
-          animation: {
-            'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-          }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Shipping Label Generator | Buat Resi Otomatis</title>
+    <meta name="description" content="Generator label pengiriman profesional untuk marketplace. Cetak resi otomatis dengan format thermal A6 untuk meningkatkan efisiensi packing Anda.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .font-serif { font-family: 'Cinzel', serif; }
+        .font-sans { font-family: 'Inter', sans-serif; }
+        .gold-gradient {
+            background: linear-gradient(135deg, #d4af37 0%, #f1d592 50%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
-      }
-    }
-  </script>
+    </style>
 </head>
+<body class="bg-green-50 text-gray-800 font-sans selection:bg-[#d4af37] selection:text-white">
 
-<body class="bg-green-50 text-gray-800 font-sans">
+    <nav class="bg-[#064e3b]/95 backdrop-blur-md text-white p-4 sticky top-0 z-50 border-b border-[#d4af37]/30">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 border-2 border-[#d4af37] flex items-center justify-center rotate-45">
+                    <span class="text-[#d4af37] font-serif font-bold -rotate-45 text-xs">S</span>
+                </div>
+                <h1 class="font-serif font-bold text-xl tracking-tighter gold-gradient">SHIPPING PRO</h1>
+            </div>
+            <div class="hidden md:flex space-x-8 text-[10px] font-bold uppercase tracking-[0.2em]">
+                <a href="#features" class="hover:text-[#d4af37] transition-colors">Fitur Utama</a>
+                <a href="#preview" class="hover:text-[#d4af37] transition-colors">Visualisasi</a>
+                <a href="#pricing" class="hover:text-[#d4af37] transition-colors">Harga</a>
+            </div>
+            <a href="https://shippinglabel.guidify.app" class="text-[10px] border border-[#d4af37] px-5 py-2 rounded-sm text-[#d4af37] font-bold uppercase tracking-widest hover:bg-[#d4af37] hover:text-[#064e3b] transition-all duration-300">
+                Dashboard &rarr;
+            </a>
+        </div>
+    </nav>
 
-<div id="sticky-timer" class="fixed top-0 left-0 w-full bg-danger text-white text-center py-2 z-50 shadow-md hidden">
-  <p class="text-sm md:text-base font-bold">
-    🔥 PROMO SELLER JUARA BERAKHIR DALAM: 
-    <span id="timer-display" class="bg-white text-danger px-2 py-0.5 rounded ml-2 font-mono text-lg">02:00:00</span>
-  </p>
-</div>
+    <header class="max-w-6xl mx-auto py-24 px-6 text-center relative overflow-hidden">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full opacity-5 pointer-events-none">
+            <div class="grid grid-cols-12 h-full border-x border-emerald-900/20">
+                <div class="col-span-1 border-r border-emerald-900/20"></div><div class="col-span-1 border-r border-emerald-900/20"></div><div class="col-span-1 border-r border-emerald-900/20"></div><div class="col-span-1 border-r border-emerald-900/20"></div>
+            </div>
+        </div>
 
-<div class="h-10"></div>
+        <div class="relative z-10">
+            <div class="inline-block border border-[#d4af37] text-[#d4af37] px-6 py-1 rounded-full text-[10px] font-bold mb-8 tracking-[0.3em] uppercase bg-white/50 backdrop-blur-sm">The Professional Choice</div>
+            <h1 class="text-5xl md:text-7xl font-serif font-bold mb-8 leading-tight text-[#064e3b]">
+                Standardisasi Label <br> <span class="gold-gradient">Logistik Modern</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-gray-600 leading-relaxed mb-12 text-lg">
+                Ubah alur packing manual Anda menjadi sistem otomatisasi yang presisi. Dukungan penuh untuk printer thermal A6 dengan resolusi barcode tingkat tinggi untuk meminimalisir kesalahan kurir.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+                <a href="https://shippinglabel.guidify.app" class="bg-[#064e3b] text-white px-12 py-5 rounded-sm font-bold shadow-2xl hover:bg-[#085a45] transition-all transform hover:-translate-y-1 w-full md:w-auto uppercase tracking-widest text-xs">
+                    Mulai Buat Label Sekarang
+                </a>
+                <div class="flex items-center space-x-4 text-left">
+                    <div class="flex -space-x-2">
+                        <div class="w-10 h-10 rounded-full bg-emerald-200 border-2 border-white flex items-center justify-center font-bold text-[10px]">99+</div>
+                    </div>
+                    <div>
+                        <p class="text-[10px] font-bold uppercase text-emerald-900">Dipercaya Oleh</p>
+                        <p class="text-xs text-gray-500">2,500+ Seller Seluruh Indonesia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
 
-<section class="bg-darkgreen text-white py-16 px-6 relative overflow-hidden">
-  <div class="absolute top-0 left-0 w-full h-full opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
-
-  <div class="max-w-4xl mx-auto text-center relative z-10">
-    <div class="inline-block bg-emerald/30 border border-gold text-gold px-4 py-1 rounded-full text-sm font-bold mb-6 tracking-wider shadow-lg">
-      🚚 WAJIB PUNYA: TOOLS CETAK RESI INSTAN
-    </div>
-    
-    <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6 font-serif">
-      Kirim Paket Lebih Cepat <br>
-      <span class="text-gold">Tampil Lebih Profesional</span>
-    </h1>
-
-    <p class="text-lg text-gray-300 max-w-2xl mx-auto mb-8 font-light">
-      Ubah resi tulis tangan yang berantakan menjadi <strong>Label Thermal A6</strong> siap tempel. Lengkap dengan <strong>Barcode Otomatis</strong> agar mudah discan kurir.
-    </p>
-
-    <div class="mb-8 p-5 bg-white/5 rounded-xl inline-block backdrop-blur-sm border border-emerald/50">
-      <p class="text-sm text-gray-300 mb-1 uppercase tracking-widest">Harga Promo Olshop</p>
-      <div class="flex items-center justify-center gap-4">
-        <span class="line-through text-gray-500 text-xl decoration-red-500">Rp 149.000</span>
-        <span class="text-gold text-5xl font-serif font-bold">Rp 49.000</span>
-      </div>
-    </div>
-
-    <div class="flex flex-col md:flex-row gap-4 justify-center">
-      <a href="#checkout" class="bg-gold text-darkgreen px-8 py-4 rounded-lg font-bold text-xl hover:bg-yellow-500 transition transform hover:-translate-y-1 shadow-lg shadow-gold/20 flex items-center justify-center gap-2">
-        <span>🚀</span> Ambil Promo Sekarang
-      </a>
-      <a href="#demo" class="border border-emerald-400 text-emerald-100 px-8 py-4 rounded-lg font-bold text-xl hover:bg-emerald-900 transition">
-        Lihat Preview
-      </a>
-    </div>
-
-    <p class="text-xs text-gray-400 mt-6 flex justify-center gap-4">
-      <span>🔒 Sekali Bayar</span>
-      <span>⚡ Support Thermal & HVS</span>
-      <span>∞ Unlimited Print</span>
-    </p>
-  </div>
-</section>
-
-<section class="bg-white border-b border-gray-200 py-10 shadow-sm relative z-20">
-  <div class="max-w-6xl mx-auto px-6">
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-gray-100">
-      
-      <div class="flex flex-col items-center">
-        <span class="text-4xl font-extrabold text-emerald mb-1">50k+</span>
-        <span class="text-xs text-gray-500 font-bold uppercase tracking-wide">Paket Terkirim</span>
-      </div>
-
-      <div class="flex flex-col items-center">
-        <span class="text-4xl font-extrabold text-gold mb-1">2.500+</span>
-        <span class="text-xs text-gray-500 font-bold uppercase tracking-wide">Toko Aktif</span>
-      </div>
-
-      <div class="flex flex-col items-center">
-        <span class="text-4xl font-extrabold text-emerald mb-1">All Exp</span>
-        <span class="text-xs text-gray-500 font-bold uppercase tracking-wide">J&T / JNE / SiCepat</span>
-      </div>
-
-      <div class="flex flex-col items-center">
-        <span class="text-4xl font-extrabold text-gold mb-1">4.9/5</span>
-        <span class="text-xs text-gray-500 font-bold uppercase tracking-wide">Seller Rating</span>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section id="demo" class="py-16 px-6 bg-green-50">
-  <div class="max-w-6xl mx-auto text-center">
-    <h2 class="text-3xl font-bold mb-4 text-darkgreen font-serif">Tampilan Modern & Rapi</h2>
-    <p class="text-gray-600 mb-10 max-w-2xl mx-auto">
-      Tinggalkan cara lama. Gunakan label yang membuat paket Anda terlihat seperti toko Official Store di Marketplace.
-    </p>
-
-    <div class="grid md:grid-cols-3 gap-6 items-start">
-      <div class="group relative rounded-xl overflow-hidden shadow-2xl border border-gray-200 bg-white">
-        <div class="absolute top-2 left-2 bg-darkgreen text-white text-xs px-2 py-1 rounded z-10 uppercase">Editor Label</div>
-        <img src="preview-shipping.jpg" alt="Editor Input Data" class="w-full h-auto transform group-hover:scale-102 transition duration-500">
-      </div>
-      
-      <div class="group relative rounded-xl overflow-hidden shadow-2xl border border-gray-200 bg-white">
-        <div class="absolute top-2 left-2 bg-darkgreen text-white text-xs px-2 py-1 rounded z-10 uppercase">Hasil Thermal A6</div>
-        <img src="preview-shipping1.jpg" alt="Preview Cetak Barcode" class="w-full h-auto transform group-hover:scale-102 transition duration-500">
-      </div>
-
-      <div class="group relative rounded-xl overflow-hidden shadow-2xl border border-gray-200 bg-white">
-        <div class="absolute top-2 left-2 bg-darkgreen text-white text-xs px-2 py-1 rounded z-10 uppercase">Tampilan Android</div>
-        <img src="preview-shipping2.jpg" alt="Aplikasi di HP" class="w-full h-auto transform group-hover:scale-102 transition duration-500">
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="py-16 px-6 bg-white">
-  <div class="max-w-5xl mx-auto">
-    <h2 class="text-3xl font-bold text-center mb-12 text-darkgreen font-serif">
-      Upgrade Toko Anda <span class="text-gold">Sekarang Juga!</span>
-    </h2>
-
-    <div class="grid md:grid-cols-2 gap-8 items-center">
-      <div class="space-y-6">
+    <section id="preview" class="max-w-6xl mx-auto pb-24 px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-serif font-bold text-[#064e3b]">Hasil Cetak Profesional</h2>
+            <p class="text-gray-500 mt-4">Tiga variasi format yang dioptimalkan untuk berbagai kebutuhan operasional</p>
+        </div>
         
-        <div class="flex gap-4">
-          <div class="bg-emerald p-3 rounded-lg h-fit text-white shadow-lg">
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v1m6 11h2m-6 0h-2v4h2v-4zM6 8v4M6 16v4m6-12v1m0 0v1m-6-1h6m-6 1h6m-6-1v1m6-1v1" /></svg>
-          </div>
-          <div>
-            <h3 class="font-bold text-xl mb-1 text-darkgreen">Auto-Barcode Generator</h3>
-            <p class="text-gray-600 text-sm leading-relaxed">
-              Cukup ketik nomor resi/booking, Barcode langsung muncul otomatis. Memudahkan kurir scan paket tanpa error.
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="group relative">
+                <div class="absolute -inset-1 bg-gradient-to-r from-[#d4af37] to-emerald-600 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+                <div class="relative bg-white p-3 rounded-xl border border-emerald-100 shadow-xl">
+                    <img src="preview-shipping.jpg" alt="Shipping Label Template 1" class="w-full h-auto rounded-lg grayscale hover:grayscale-0 transition-all duration-500">
+                    <div class="mt-4 p-4 text-center">
+                        <h3 class="font-serif font-bold text-[#064e3b]">Standard Format</h3>
+                        <p class="text-[10px] text-gray-400 mt-1 uppercase tracking-widest">Optimized for A6 Thermal</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative md:translate-y-8">
+                <div class="absolute -inset-1 bg-gradient-to-r from-[#d4af37] to-emerald-600 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+                <div class="relative bg-white p-3 rounded-xl border border-emerald-100 shadow-xl">
+                    <img src="preview-shipping1.jpg" alt="Shipping Label Template 2" class="w-full h-auto rounded-lg grayscale hover:grayscale-0 transition-all duration-500">
+                    <div class="mt-4 p-4 text-center">
+                        <h3 class="font-serif font-bold text-[#064e3b]">High Contrast Barcode</h3>
+                        <p class="text-[10px] text-gray-400 mt-1 uppercase tracking-widest">Courier Scanner Friendly</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative">
+                <div class="absolute -inset-1 bg-gradient-to-r from-[#d4af37] to-emerald-600 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+                <div class="relative bg-white p-3 rounded-xl border border-emerald-100 shadow-xl">
+                    <img src="preview-shipping2.jpg" alt="Shipping Label Template 3" class="w-full h-auto rounded-lg grayscale hover:grayscale-0 transition-all duration-500">
+                    <div class="mt-4 p-4 text-center">
+                        <h3 class="font-serif font-bold text-[#064e3b]">Compact Layout</h3>
+                        <p class="text-[10px] text-gray-400 mt-1 uppercase tracking-widest">Efficiency Oriented</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="bg-[#064e3b] py-32 px-6 overflow-hidden relative">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-20 items-center">
+            <div>
+                <div class="text-[#d4af37] font-bold text-[10px] uppercase tracking-[0.4em] mb-6">Core Technology</div>
+                <h2 class="text-4xl font-serif font-bold text-white mb-12 leading-tight">Fitur Yang Mengubah <br> Cara Anda Bekerja</h2>
+                
+                <div class="space-y-12">
+                    <div class="flex gap-6">
+                        <div class="flex-shrink-0 w-12 h-12 border border-[#d4af37]/50 flex items-center justify-center rounded-sm">
+                            <svg class="w-6 h-6 text-[#d4af37]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold mb-2">Automated Data Pull</h3>
+                            <p class="text-emerald-100/70 text-sm leading-relaxed">Cukup masukkan detail pesanan, dan sistem akan menghasilkan label sesuai standar ekspedisi tanpa input manual.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-6">
+                        <div class="flex-shrink-0 w-12 h-12 border border-[#d4af37]/50 flex items-center justify-center rounded-sm">
+                            <svg class="w-6 h-6 text-[#d4af37]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold mb-2">Thermal Ready A6</h3>
+                            <p class="text-emerald-100/70 text-sm leading-relaxed">Format presisi untuk kertas 100x150mm. Barcode dan QR Code sangat tajam, mencegah kegagalan scan di gudang sortir.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-6">
+                        <div class="flex-shrink-0 w-12 h-12 border border-[#d4af37]/50 flex items-center justify-center rounded-sm">
+                            <svg class="w-6 h-6 text-[#d4af37]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.040L3 14.535a12.02 12.02 0 001.018 7.556m1.1-7.556a11.96 11.96 0 005.1-5.1m0 0a11.96 11.96 0 005.1 5.1"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold mb-2">Legality & Accuracy</h3>
+                            <p class="text-emerald-100/70 text-sm leading-relaxed">Data dilindungi enkripsi. Akurasi penulisan alamat hingga tingkat kode pos untuk memastikan paket tidak salah alamat.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative">
+                <div class="absolute -top-10 -right-10 w-64 h-64 bg-emerald-800/50 rounded-full blur-3xl"></div>
+                <div class="relative bg-emerald-900 border border-emerald-700 p-8 rounded-sm shadow-2xl">
+                    <div class="flex justify-between items-center mb-12">
+                        <div class="flex space-x-2">
+                            <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                        </div>
+                        <div class="text-[10px] text-emerald-500 font-mono tracking-widest uppercase italic font-bold tracking-tighter">Running System Status: OK</div>
+                    </div>
+                    
+                    <div class="space-y-6 font-mono text-[10px]">
+                        <div class="flex justify-between text-emerald-500 italic font-bold tracking-tighter uppercase underline decoration-emerald-500">
+                            <span>Processing Batch #9921</span>
+                            <span>98.2%</span>
+                        </div>
+                        <div class="w-full bg-emerald-950 h-1 rounded-full overflow-hidden">
+                            <div class="bg-[#d4af37] h-full w-[98%]"></div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4 pt-8">
+                            <div class="border border-emerald-700 p-4 rounded-sm">
+                                <p class="text-emerald-700 mb-1 uppercase tracking-widest italic font-bold tracking-tighter underline decoration-emerald-500">Verified Address</p>
+                                <p class="text-emerald-100 font-bold text-lg italic font-bold tracking-tighter uppercase underline decoration-emerald-500">9,201+</p>
+                            </div>
+                            <div class="border border-emerald-700 p-4 rounded-sm">
+                                <p class="text-emerald-700 mb-1 uppercase tracking-widest italic font-bold tracking-tighter underline decoration-emerald-500">Labels Printed</p>
+                                <p class="text-emerald-100 font-bold text-lg italic font-bold tracking-tighter uppercase underline decoration-emerald-500">14.5k</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-4xl mx-auto py-32 px-6">
+        <div class="prose prose-emerald lg:prose-xl mx-auto text-gray-700 leading-loose">
+            <h2 class="text-3xl font-serif font-bold text-[#064e3b] text-center mb-16">Standar Baru Keamanan Logistik Anda</h2>
+            <p>Di dunia e-commerce yang kompetitif, kecepatan bukan lagi segalanya. **Akurasi adalah fondasi kepercayaan.** Setiap kali Anda mencetak label yang sulit terbaca, Anda tidak hanya menanggung risiko finansial dari paket yang retur, tetapi juga merusak reputasi toko Anda di mata pembeli.</p>
+            <p>Sistem **Shipping Label Pro** lahir dari kebutuhan akan transparansi dan profesionalisme. Kami memahami bahwa setiap resi adalah "wajah" dari bisnis Anda. Dengan menggunakan generator kami, Anda memastikan bahwa setiap paket yang dikirim telah memenuhi standar industri logistik modern.</p>
+            
+            <div class="grid md:grid-cols-2 gap-12 my-20">
+                <div class="bg-white p-10 border-l-4 border-[#d4af37] shadow-lg italic">
+                    "Dulu packing menghabiskan waktu 4 jam per hari karena harus tulis manual. Sekarang dengan generator ini, hanya butuh 15 menit. Sangat membantu!"
+                    <div class="mt-6 font-bold text-[#064e3b] non-italic">— Andi S, Owner Fashion Brand</div>
+                </div>
+                <div class="bg-white p-10 border-l-4 border-[#d4af37] shadow-lg italic">
+                    "Resolusi barcodenya gila sih, kurir pick-up nggak pernah ngeluh lagi soal label buram. Benar-benar profesional hasilnya."
+                    <div class="mt-6 font-bold text-[#064e3b] non-italic">— Maria L, Marketplace Seller</div>
+                </div>
+            </div>
+
+            <h3 class="text-2xl font-serif font-bold text-[#064e3b] mt-24 mb-8 italic font-bold tracking-tighter uppercase underline decoration-emerald-500">Langkah Menuju Efisiensi Maksimal</h3>
+            <p>Kami telah menyederhanakan proses kompleks menjadi tiga langkah intuitif. Anda hanya perlu memilih platform, memasukkan detail penerima, dan menekan tombol cetak. Biarkan algoritma kami menangani pengaturan layout, margin, dan optimasi barcode secara otomatis.</p>
+        </div>
+    </section>
+
+    <section class="bg-emerald-950 py-32 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-serif font-bold text-white text-center mb-20 gold-gradient">Frequently Asked Questions</h2>
+            <div class="space-y-6">
+                <div class="bg-emerald-900/50 p-8 border border-emerald-800 rounded-sm">
+                    <h3 class="text-[#d4af37] font-bold mb-4 uppercase tracking-widest italic font-bold tracking-tighter uppercase underline decoration-emerald-500">Apakah label ini aman untuk data pribadi?</h3>
+                    <p class="text-emerald-100/60 text-sm leading-relaxed italic font-bold tracking-tighter uppercase underline decoration-emerald-500">Tentu. Kami tidak menyimpan data sensitif di server permanen. Semua data diproses secara real-time untuk kebutuhan pencetakan dan langsung dihapus dari cache sistem setelah sesi berakhir.</p>
+                </div>
+                <div class="bg-emerald-900/50 p-8 border border-emerald-800 rounded-sm">
+                    <h3 class="text-[#d4af37] font-bold mb-4 uppercase tracking-widest italic font-bold tracking-tighter uppercase underline decoration-emerald-500">Printer apa yang direkomendasikan?</h3>
+                    <p class="text-emerald-100/60 text-sm leading-relaxed italic font-bold tracking-tighter uppercase underline decoration-emerald-500">Sistem kami dioptimalkan untuk semua jenis printer thermal (Bluetooth maupun USB) dengan ukuran kertas 100mm x 150mm. Namun, Anda tetap bisa menggunakan printer biasa dengan penyesuaian skala cetak.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-emerald-950 py-20 px-6 border-t border-emerald-800">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-12 text-center md:text-left">
+            <div>
+                <div class="flex items-center space-x-2 mb-6 justify-center md:justify-start">
+                    <div class="w-6 h-6 border border-[#d4af37] flex items-center justify-center rotate-45">
+                        <span class="text-[#d4af37] font-serif font-bold -rotate-45 text-[8px]">S</span>
+                    </div>
+                    <h1 class="font-serif font-bold text-lg gold-gradient">SHIPPING PRO</h1>
+                </div>
+                <p class="text-emerald-900 text-[10px] font-mono italic font-bold tracking-tighter uppercase underline decoration-emerald-500">Elite Logistics Standard Since 2024</p>
+            </div>
+            <div class="flex gap-12 text-gray-500 font-bold text-[10px] uppercase tracking-[0.3em]">
+                <a href="#" class="hover:text-[#d4af37] transition-colors">Privacy</a>
+                <a href="#" class="hover:text-[#d4af37] transition-colors">Terms</a>
+                <a href="#" class="hover:text-[#d4af37] transition-colors">Sitemap</a>
+            </div>
+            <p class="text-gray-600 text-[10px] uppercase tracking-widest font-bold tracking-tighter uppercase underline decoration-emerald-500">
+                &copy; 2026 SHIPPING PRO. ALL RIGHTS RESERVED.
             </p>
-          </div>
         </div>
-
-        <div class="flex gap-4">
-          <div class="bg-emerald p-3 rounded-lg h-fit text-white shadow-lg">
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" /></svg>
-          </div>
-          <div>
-            <h3 class="font-bold text-xl mb-1 text-darkgreen">Siap Cetak Thermal (A6)</h3>
-            <p class="text-gray-600 text-sm leading-relaxed">
-              Layout sudah disetting pas ukuran 100x150mm (A6). Tidak perlu atur margin lagi. Bisa juga pakai printer biasa (A4).
-            </p>
-          </div>
-        </div>
-
-        <div class="flex gap-4">
-          <div class="bg-emerald p-3 rounded-lg h-fit text-white shadow-lg">
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
-          </div>
-          <div>
-            <h3 class="font-bold text-xl mb-1 text-darkgreen">Smart Memory Toko</h3>
-            <p class="text-gray-600 text-sm leading-relaxed">
-              Data pengirim (Nama Toko & No HP) tersimpan otomatis. Tidak perlu ketik ulang setiap kali ada orderan baru.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div class="bg-white p-6 rounded-xl shadow-2xl border border-gray-100">
-        <h4 class="font-bold mb-4 text-center text-darkgreen font-serif border-b pb-4">PERBANDINGAN CARA KERJA</h4>
-        <div class="space-y-4 text-sm">
-          <div class="flex justify-between items-center border-b border-gray-50 pb-2">
-            <span class="text-gray-500">Tulis Tangan</span>
-            <span class="text-red-500 font-bold">❌ Capek & Lama</span>
-          </div>
-           <div class="flex justify-between items-center border-b border-gray-50 pb-2">
-            <span class="text-gray-500">Scan Barcode Kurir</span>
-            <span class="text-red-500 font-bold">❌ Tidak Ada</span>
-          </div>
-           <div class="flex justify-between items-center border-b border-gray-50 pb-2">
-            <span class="text-gray-500">Kesan Toko</span>
-            <span class="text-red-500 font-bold">❌ Kurang Bonafit</span>
-          </div>
-          <div class="bg-darkgreen p-5 rounded text-center mt-4 shadow-lg">
-            <p class="font-serif font-bold text-gold mb-1">SHIPPING LABEL PRO</p>
-            <p class="text-white text-lg font-bold">✅ CEPAT, RAPI, CUAN!</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="py-16 px-6 bg-green-50">
-  <div class="max-w-5xl mx-auto text-center">
-    <h2 class="text-3xl font-bold mb-10 text-darkgreen font-serif">Cara Pakai (4 Langkah Simpel)</h2>
-    
-    <div class="grid md:grid-cols-4 gap-6 text-left">
-      <div class="relative pl-8 border-l-2 border-emerald">
-        <div class="absolute -left-3 top-0 bg-gold text-darkgreen w-6 h-6 rounded-full text-center font-bold text-sm leading-6 border border-darkgreen">1</div>
-        <h4 class="font-bold text-lg mb-2 text-darkgreen font-serif">Buka File</h4>
-        <p class="text-sm text-gray-600">Buka file HTML di Browser Chrome (Android atau Laptop).</p>
-      </div>
-      <div class="relative pl-8 border-l-2 border-emerald">
-        <div class="absolute -left-3 top-0 bg-gold text-darkgreen w-6 h-6 rounded-full text-center font-bold text-sm leading-6 border border-darkgreen">2</div>
-        <h4 class="font-bold text-lg mb-2 text-darkgreen font-serif">Isi Data Toko</h4>
-        <p class="text-sm text-gray-600">Input nama toko sekali saja, lalu klik Simpan Toko.</p>
-      </div>
-      <div class="relative pl-8 border-l-2 border-emerald">
-        <div class="absolute -left-3 top-0 bg-gold text-darkgreen w-6 h-6 rounded-full text-center font-bold text-sm leading-6 border border-darkgreen">3</div>
-        <h4 class="font-bold text-lg mb-2 text-darkgreen font-serif">Input Order</h4>
-        <p class="text-sm text-gray-600">Masukkan No. Resi (Barcode muncul) dan data pembeli.</p>
-      </div>
-      <div class="relative pl-8 border-l-2 border-emerald">
-        <div class="absolute -left-3 top-0 bg-gold text-darkgreen w-6 h-6 rounded-full text-center font-bold text-sm leading-6 border border-darkgreen">4</div>
-        <h4 class="font-bold text-lg mb-2 text-darkgreen font-serif">Cetak Label</h4>
-        <p class="text-sm text-gray-600">Klik Cetak Label. Siap tempel di paket!</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="checkout" class="py-20 px-6 bg-darkgreen text-white text-center relative overflow-hidden">
-   <div class="absolute top-0 right-0 w-64 h-64 bg-emerald rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse-slow"></div>
-   <div class="absolute bottom-0 left-0 w-64 h-64 bg-yellow-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse-slow"></div>
-
-  <div class="max-w-4xl mx-auto relative z-10">
-    <h2 class="text-3xl md:text-5xl font-bold mb-6 font-serif">Modal Sekali, Untung Berkali-kali</h2>
-    <p class="text-gray-300 mb-8 text-lg">
-      Jangan biarkan waktu Anda habis hanya untuk menulis alamat paket.<br>
-      Otomatisasi sekarang juga!
-    </p>
-
-    <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl max-w-lg mx-auto border border-emerald/50 shadow-2xl mb-8 relative">
-      <div class="absolute -top-4 right-4 bg-danger text-white px-4 py-1 rounded-full text-sm font-bold shadow-md transform rotate-2 uppercase">
-        DISKON 67%
-      </div>
-
-      <div class="flex justify-between items-end mb-4 border-b border-gray-600 pb-4">
-        <span class="text-gray-300 font-serif">Harga Normal</span>
-        <span class="line-through text-gray-400 font-serif">Rp 149.000</span>
-      </div>
-      <div class="flex justify-between items-end mb-6">
-        <span class="text-gold font-bold text-xl animate-pulse uppercase tracking-widest">HARGA PROMO</span>
-        <span class="text-5xl font-bold text-white font-serif">Rp 49rb</span>
-      </div>
-      
-      <a href="http://lynk.id/tukastore/zk37z84dqrox/checkout" class="block w-full bg-gold text-darkgreen font-bold text-xl py-4 rounded-lg hover:bg-yellow-500 transition transform hover:scale-105 shadow-lg border border-yellow-400 uppercase tracking-wide">
-        DOWNLOAD SEKARANG ➔
-      </a>
-      <p class="text-xs text-gray-400 mt-3 italic">Promo berakhir saat timer di atas habis.</p>
-    </div>
-
-    <div class="text-sm text-gray-400 space-x-4 flex justify-center items-center font-serif">
-      <span class="flex items-center gap-1">★ 4.9/5 Rating</span>
-      <span>•</span>
-      <span>Garansi File Works 100%</span>
-    </div>
-  </div>
-</section>
-
-<footer class="bg-darkgreen text-gray-400 py-8 text-center text-sm border-t border-emerald-900">
-  <p class="font-serif">© 2025 Shipping Label Pro. All Rights Reserved.</p>
-  <p class="mt-2 text-xs opacity-50">Produk digital - Non Refundable.</p>
-</footer>
-
-<script>
-  document.addEventListener('DOMContentLoaded', function() {
-    const timerElement = document.getElementById('timer-display');
-    const stickyBar = document.getElementById('sticky-timer');
-    const STORAGE_KEY = 'shipping_promo_endtime'; 
-    const DURATION_HOURS = 2;
-
-    stickyBar.classList.remove('hidden');
-
-    let endTime = localStorage.getItem(STORAGE_KEY);
-
-    if (!endTime) {
-      const now = new Date();
-      now.setHours(now.getHours() + DURATION_HOURS);
-      endTime = now.getTime();
-      localStorage.setItem(STORAGE_KEY, endTime);
-    }
-
-    function updateTimer() {
-      const now = new Date().getTime();
-      const distance = endTime - now;
-
-      if (distance < 0) {
-        timerElement.innerHTML = "00:00:00";
-        return;
-      }
-
-      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-
-      timerElement.innerHTML = 
-        (hours < 10 ? "0" + hours : hours) + ":" + 
-        (minutes < 10 ? "0" + minutes : minutes) + ":" + 
-        (seconds < 10 ? "0" + seconds : seconds);
-    }
-
-    setInterval(updateTimer, 1000);
-    updateTimer(); 
-  });
-</script>
+    </footer>
 
 </body>
 </html>

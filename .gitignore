@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+node_modules/
+# Jika Anda ingin Vercel yang menjalankan build, abaikan folder public
+# public/

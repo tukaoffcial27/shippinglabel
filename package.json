@@ -1,7 +1,12 @@
 {
-  "name": "shipping-pro",
+  "name": "shipping-label-maker",
   "version": "1.0.0",
+  "description": "pSEO for Shipping Label Maker",
+  "main": "api/index.py",
   "scripts": {
-    "build": "node generate.js"
-  }
+    "dev": "python3 api/index.py",
+    "build": "python3 generate_pages.py"
+  },
+  "dependencies": {},
+  "devDependencies": {}
 }
